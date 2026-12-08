@@ -2,20 +2,20 @@
 # Manual edits may be lost in future updates.
 
 provider "registry.terraform.io/ibm-cloud/ibm" {
-  version     = "2.10.1"
-  constraints = "~> 2.10.0"
+  version     = "2.11.0"
+  constraints = "~> 2.11.0"
   hashes = [
-    "h1:7MMWC+4cq6Kc9A+ifc3wHUvZaYv5GCuhyBidQKN233M=",
-    "h1:7vqyjMY9bx+ELCPA2d538OnFLoUN3ejPKzBWHQS7W5M=",
-    "h1:IrOZFPlcnhcGUpjsE0q8u7YEqR7kFcD9LVaFHzeqZ/E=",
-    "h1:Ts/7fxv1muP9Vh7XRFieD/yLOCRlcXBBXHNGdVqtB5A=",
-    "h1:w+fFgx6Gm/4R8c/G3NjgscdcLt+uSDQbPtkaEpbj4dk=",
-    "h1:zYkrpHojqig31fw++9aeXCMQuY41NG1sBlHBJMzm18A=",
-    "zh:22d90859378a227c9428ceceac6070d0decb87759251016d4bbc1b54b76a0c50",
-    "zh:44c62fefb738c04684c53df07cd495e8d63042d88f3e7ec7b41f863a0343cffb",
-    "zh:865139f6f8d79a6b7653c5b15ccbe55184ae3bde65750d5cdc70415be2cf8bcd",
-    "zh:c1168f36c07fdff89afbe508a4dbc90c94e0f030e8ca2bcc42c63a25735f489e",
-    "zh:cec617bac9c7f99ec6b760a0395f0cea3a4ba67e81e786c983d68403dcd4c172",
-    "zh:eb1ce6f7ddda122da49a4d3fd71951e588b544311cddeaa589723102ff3e5de8",
+    "h1:0G/5CL98j2wKDnez0Ju/HTr2UNMJfHwV9fY29PG7jyM=",
+    "h1:2ABxgAv7d8hOpw+3PqwSWtt7QwLTuDNPv3dwfHKXZvE=",
+    "h1:CnKFJ5jBQVX59p+fSFk+To/E0SwoOulkWbUpJiLl3OY=",
+    "h1:DHNkASYKgOoYiheraDXZZ8pt3idx18dwRYSrD9rZ2W4=",
+    "h1:L2gN8rXAOjytRAU+agBLiebEgvRicKRqTwoa3e6Sz98=",
+    "h1:oLHjyB9gcv8LPt5OrZnpcQcqVMSyICdt0x7SGS3mHG4=",
+    "zh:0d47dd4f9459c4f67d6f94453b09a0ef48c1b2b8ab97204127aafd0c2c0c5154",
+    "zh:3b4677b09c9865ee1e1fea4c17dc3e64b5d4e87110c5a9af5cd19b5c53a2f3e7",
+    "zh:5a2c0b4840ee738fea4721c7559b329514f1130e841e23aed98bda73ecbf1449",
+    "zh:6366d4cb4c05aed9373ac9d019acd9a5b672b4d962b52a1ce5ba2906cb42282a",
+    "zh:7e05b3694a4228488c67908ec381be3574b967025fc918141e69c6467c63024a",
+    "zh:a800403f0c4a2d9d8a9cebacdb0399f7a441547354bff4a660d94b9b102a4619",
   ]
 }
